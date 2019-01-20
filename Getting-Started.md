@@ -17,13 +17,15 @@ because it was small and we had one on hand.
 
 First, install the dependencies. The server requires:
 - Python 3 (tested on 3.5/3.6, but earlier versions may work as well)
-- GStreamer 1.0 tools and base plugins
+- Gstreamer 1.x 'base' and 'good' plugins
+- GStreamer 1.x tools
 - Pygame
 
 On Ubuntu 18.04, you can install these dependencies as follows:
 ```sh
 $ sudo apt install python3 python3-pip
-$ sudo apt install gstreamer1.0-tools gstreamer1.0-plugins-base
+$ sudo apt install gstreamer1.0-plugins-base gstreamer1.0-plugins-good
+$ sudo apt install gstreamer1.0-tools
 $ sudo pip3 install pygame
 ```
 
@@ -75,7 +77,7 @@ because it was relatively cheap and small enough to fit in our hydrotube.
 
 First, install the dependencies. The client requires:
 - Python 3 (tested on 3.5/3.6, but earlier versions may work as well)
-- GStreamer 1.0 base plugins
+- GStreamer 1.x 'base' and 'good' plugins
 - PyGObject
 - pySerial
 - psutil
@@ -83,7 +85,7 @@ First, install the dependencies. The client requires:
 On Raspbian Stretch Lite, you can install these dependencies as follows:
 ```
 $ sudo apt install python3 python3-pip python3-gi
-$ sudo apt install gstreamer1.0 gstreamer1.0-plugins-base
+$ sudo apt install gstreamer1.0-plugins-base gstreamer1.0-plugins-good
 $ sudo pip3 install pyserial psutil
 ```
 
